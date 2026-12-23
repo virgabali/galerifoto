@@ -215,7 +215,9 @@ private fun PhotoAppRoot(viewModel: GalleryViewModel) {
     LaunchedEffect(Unit) {
         val status = checkMediaPermissions(context)
         if (!status.hasAccess) {
-            launchPermissionRequest()
+            // Jangan langsung memanggil dialog sistem: tampilkan layar izin aplikasi dulu.
+            // Dialog Android baru muncul setelah pengguna menekan tombol "Izinkan".
+            evaluateAndSyncPermissions(fromResume = false)
         } else {
             evaluateAndSyncPermissions(fromResume = false)
             if ((status.needsVideoPermission || status.needsWritePermission) && !hasPromptedMissingVideo) {

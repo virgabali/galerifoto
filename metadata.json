@@ -1,0 +1,8 @@
+{
+  "name": "Gallery",
+  "description": "Lightweight offline photo gallery & RAW editor with swipe folder navigation, photo collage studio, Ultra HDR, and full non-destructive editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

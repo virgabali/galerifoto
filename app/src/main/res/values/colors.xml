@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ubuntu_orange">#E95420</color>
+    <color name="ubuntu_aubergine">#77216F</color>
+    <color name="ubuntu_surface_light">#FAFAFA</color>
+    <color name="ubuntu_surface_dark">#181716</color>
+</resources>
